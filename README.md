@@ -229,4 +229,6 @@ curl -s -o /dev/null -w '%{http_code}\n' "$BASE/watch?v=dQw4w9WgXcQ"
 
 ## 9. ライセンス
 
-MIT（`LICENSE` を追加して利用してください）
+MIT（詳細は `LICENSE` を参照してください）
+
+なお、本プロジェクトは YouTube（Google）とは無関係の非公式クライアントです。YouTube の利用規約に従い、個人利用の範囲でご利用ください。
